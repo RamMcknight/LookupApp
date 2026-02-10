@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1280" height="720" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="40" width="1280" height="70" rx="18" fill="#0f172a"/>
+  <text x="100" y="85" fill="#ffffff" font-family="Segoe UI, Arial" font-size="24">Search Clients</text>
+
+  <rect x="100" y="130" width="1200" height="60" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="125" y="168" fill="#64748b" font-family="Segoe UI, Arial" font-size="18">Company / Phone / Staff name</text>
+
+  <rect x="100" y="215" width="1200" height="505" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="125" y="255" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Results</text>
+
+  <rect x="125" y="280" width="1150" height="70" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="322" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">ABC Corp</text>
+  <text x="350" y="322" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0100</text>
+  <text x="900" y="322" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">3 matches</text>
+  <rect x="1070" y="295" width="180" height="40" rx="18" fill="#0ea5e9"/>
+  <text x="1105" y="321" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">View Profile</text>
+
+  <rect x="125" y="365" width="1150" height="70" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="407" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">Greenline Co</text>
+  <text x="350" y="407" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0104</text>
+  <text x="900" y="407" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">1 match</text>
+  <rect x="1070" y="380" width="180" height="40" rx="18" fill="#0ea5e9"/>
+  <text x="1105" y="406" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">View Profile</text>
+
+  <rect x="125" y="450" width="1150" height="70" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="492" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">Metro Services</text>
+  <text x="350" y="492" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0110</text>
+  <text x="900" y="492" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">2 matches</text>
+  <rect x="1070" y="465" width="180" height="40" rx="18" fill="#0ea5e9"/>
+  <text x="1105" y="491" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">View Profile</text>
+</svg>

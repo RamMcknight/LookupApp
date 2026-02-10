@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1280" height="720" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="40" width="1280" height="70" rx="18" fill="#0f172a"/>
+  <text x="100" y="85" fill="#ffffff" font-family="Segoe UI, Arial" font-size="24">Create Ticket (Ninja)</text>
+
+  <rect x="100" y="140" width="580" height="80" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="190" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Client</text>
+
+  <rect x="720" y="140" width="580" height="80" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="750" y="190" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Contact Person</text>
+
+  <rect x="100" y="240" width="1200" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="300" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Issue Summary</text>
+
+  <rect x="100" y="380" width="1200" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="450" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Details / Notes</text>
+
+  <rect x="520" y="590" width="360" height="70" rx="12" fill="#0ea5e9"/>
+  <text x="635" y="635" fill="#ffffff" font-size="18" font-family="Segoe UI, Arial">Submit Ticket</text>
+</svg>

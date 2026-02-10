@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <text x="60" y="70" fill="#0f172a" font-family="Segoe UI, Arial" font-size="28">User Roles & Permissions</text>
+
+  <rect x="100" y="150" width="380" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="130" y="205" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Viewer (Support Staff)</text>
+  <text x="130" y="240" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Search & view profiles</text>
+  <text x="130" y="270" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Create Ninja ticket</text>
+
+  <rect x="520" y="150" width="380" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="550" y="205" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Admin</text>
+  <text x="550" y="240" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Add/Edit client data</text>
+  <text x="550" y="270" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Validation & dedupe</text>
+
+  <rect x="940" y="150" width="380" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="970" y="205" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">System Owner</text>
+  <text x="970" y="240" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Environments & security</text>
+  <text x="970" y="270" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Deployment governance</text>
+
+  <rect x="420" y="420" width="560" height="200" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="450" y="470" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Permission Scope</text>
+  <text x="450" y="505" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Viewer: read-only + ticket link</text>
+  <text x="450" y="535" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Admin: create/edit + data quality rules</text>
+  <text x="450" y="565" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Owner: security, environments, release</text>
+</svg>

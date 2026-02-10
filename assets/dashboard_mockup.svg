@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1280" height="720" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="40" width="1280" height="70" rx="18" fill="#0f172a"/>
+  <text x="100" y="85" fill="#ffffff" font-family="Segoe UI, Arial" font-size="24">SavegreenIT — Client Quick‑Lookup</text>
+
+  <rect x="100" y="130" width="1200" height="60" rx="10" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="125" y="168" fill="#64748b" font-family="Segoe UI, Arial" font-size="18">Search clients, tickets, or staff…</text>
+
+  <rect x="100" y="215" width="360" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="125" y="250" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Quick Stats</text>
+  <text x="125" y="285" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Clients: 1,240</text>
+  <text x="125" y="315" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Active: 312</text>
+  <text x="125" y="345" fill="#475569" font-size="16" font-family="Segoe UI, Arial">New today: 18</text>
+
+  <rect x="480" y="215" width="820" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="505" y="250" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Recent Searches</text>
+  <text x="505" y="285" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• ABC Corp — 555‑0100</text>
+  <text x="505" y="315" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Greenline Co — 555‑0104</text>
+  <text x="505" y="345" fill="#475569" font-size="16" font-family="Segoe UI, Arial">• Metro Services — 555‑0110</text>
+
+  <rect x="100" y="400" width="1200" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="125" y="435" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Client List</text>
+
+  <rect x="125" y="460" width="1150" height="55" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="495" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">ABC Corp</text>
+  <text x="350" y="495" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0100</text>
+  <rect x="1100" y="470" width="150" height="35" rx="18" fill="#0ea5e9"/>
+  <text x="1125" y="494" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">Open Profile</text>
+
+  <rect x="125" y="525" width="1150" height="55" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="560" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">Greenline Co</text>
+  <text x="350" y="560" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0104</text>
+  <rect x="1100" y="535" width="150" height="35" rx="18" fill="#0ea5e9"/>
+  <text x="1125" y="559" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">Open Profile</text>
+
+  <rect x="125" y="590" width="1150" height="55" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="150" y="625" fill="#0f172a" font-size="16" font-family="Segoe UI, Arial">Metro Services</text>
+  <text x="350" y="625" fill="#64748b" font-size="16" font-family="Segoe UI, Arial">555‑0110</text>
+  <rect x="1100" y="600" width="150" height="35" rx="18" fill="#0ea5e9"/>
+  <text x="1125" y="624" fill="#ffffff" font-size="14" font-family="Segoe UI, Arial">Open Profile</text>
+</svg>

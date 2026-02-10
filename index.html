@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SavegreenIT Client Quick-Lookup App — Roadmap Presentation</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --fg: #0f172a;
+      --accent: #0ea5e9;
+      --muted: #64748b;
+      --card: #ffffff;
+      --line: #e2e8f0;
+      --good: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+    }
+    header {
+      padding: 48px 24px;
+      text-align: center;
+      background: linear-gradient(135deg, #0f172a 0%, #1f2937 60%);
+      border-bottom: 1px solid var(--line);
+      color: #ffffff;
+    }
+    header h1 { margin: 0 0 8px; font-size: 36px; }
+    header p { margin: 0; color: #cbd5f5; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+      padding: 12px 24px;
+      z-index: 10;
+    }
+    nav a {
+      color: #0f172a;
+      text-decoration: none;
+      margin-right: 16px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--accent); }
+
+    section {
+      padding: 36px 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h2 { font-size: 28px; margin: 0 0 16px; }
+    h3 { font-size: 20px; margin: 18px 0 8px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .muted { color: var(--muted); }
+
+    .diagram {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      align-items: center;
+      text-align: center;
+    }
+    .box {
+      border: 2px solid var(--accent);
+      padding: 14px;
+      border-radius: 12px;
+      background: #f8fafc;
+      min-height: 80px;
+    }
+    .arrow { font-size: 20px; color: var(--accent); }
+
+    .timeline {
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+    }
+    .timeline .week { margin-bottom: 18px; }
+    .timeline .week h4 { margin: 0 0 6px; }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    footer {
+      padding: 24px;
+      text-align: center;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SavegreenIT Client Quick‑Lookup App</h1>
+    <p>Power Apps + SharePoint Roadmap | Prepared for Sir Jorge & Ma’am Mai</p>
+  </header>
+
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#platform">Target Setup</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#data-model">Data Model</a>
+    <a href="#mockups">UI Mockups</a>
+    <a href="#flow">User Flow</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#next">Next Steps</a>
+  </nav>
+
+  <section id="overview">
+    <h2>Project Overview</h2>
+    <div class="card">
+      <p><strong>Goal:</strong> A fast, searchable client profile app for support staff.</p>
+      <ul>
+        <li>Search by company / phone / staff name</li>
+        <li>View main client info, contacts, tools/services, links</li>
+        <li>One‑click “Create Ticket” in Ninja (MVP = link)</li>
+        <li>Admin workflow for clean, reliable data</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="platform">
+    <h2>Target Setup (Power Platform)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>SharePoint Lists</h3>
+        <p class="muted">Main database: Clients, Contacts, Tools/Services, Links.</p>
+      </div>
+      <div class="card">
+        <h3>Power Apps (Canvas)</h3>
+        <p class="muted">Mobile/desktop UI for support team fast lookup.</p>
+      </div>
+      <div class="card">
+        <h3>Power Automate</h3>
+        <p class="muted">Optional: Forms → SharePoint, validation, notifications.</p>
+      </div>
+      <div class="card">
+        <h3>Authentication</h3>
+        <p class="muted">Microsoft 365 / Entra ID login (password reset handled by Microsoft).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture">
+    <h2>Architecture & Diagrams</h2>
+    <div class="card">
+      <h3>Detailed Network / Data Flow</h3>
+      <p class="muted">Authentication uses Microsoft 365/Entra ID. Power Apps requests client data from SharePoint Lists. When the user taps “Create Ticket,” the app opens Ninja with the client pre‑selected (MVP link).</p>
+      <img src="network_diagram.svg" alt="Detailed network diagram" style="width:100%; border-radius:12px; border:1px solid #e2e8f0;" />
+    </div>
+    <div class="card">
+      <h3>Data Flow (Search → Profile → Ticket)</h3>
+      <p class="muted">1) Staff enters a search term. 2) Power Apps queries SharePoint. 3) Results list is shown. 4) Selecting a client opens the profile. 5) Ticket button opens Ninja for quick creation.</p>
+      <img src="data_flow_diagram.svg" alt="Data flow diagram" style="width:100%; border-radius:12px; border:1px solid #e2e8f0;" />
+    </div>
+    <div class="card">
+      <h3>User Roles & Permissions</h3>
+      <p class="muted">Viewer: read‑only access for searching and viewing profiles. Admin: can create/edit records and enforce validation rules. System Owner: manages environments, security, and releases.</p>
+      <img src="roles_diagram.svg" alt="Roles diagram" style="width:100%; border-radius:12px; border:1px solid #e2e8f0;" />
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <h2>Roadmap (Week 1–6)</h2>
+    <div class="timeline">
+      <div class="week">
+        <h4>Week 1 — Discovery + Data Model + Setup</h4>
+        <ul>
+          <li>Finalize fields & required rules</li>
+          <li>Design SharePoint Lists + relationships</li>
+          <li>Define roles (Viewer vs Admin)</li>
+          <li>Create Dev/Test/Prod environments</li>
+          <li>Confirm Ninja integration (link)</li>
+        </ul>
+        <p class="muted">Deliverables: data dictionary + list structure, skeleton app</p>
+      </div>
+      <div class="week">
+        <h4>Week 2 — Core App (Search + Profile v1)</h4>
+        <ul>
+          <li>Search by company / phone / staff name</li>
+          <li>Results list with duplicates handling</li>
+          <li>Client profile: main info block</li>
+          <li>Basic navigation + performance tuning</li>
+        </ul>
+        <p class="muted">Deliverable: working search → correct profile</p>
+      </div>
+      <div class="week">
+        <h4>Week 3 — Profile v2 (Contacts, Tools, Links)</h4>
+        <ul>
+          <li>Contacts section (Top 2 + view all)</li>
+          <li>Tools/Services matrix (Top 2 + view all)</li>
+          <li>Ninja “Create Ticket” button</li>
+          <li>UI polish for speed (big buttons, copy‑to‑clipboard)</li>
+        </ul>
+        <p class="muted">Deliverable: feature‑complete client profile (MVP)</p>
+      </div>
+      <div class="week">
+        <h4>Week 4 — Admin + Data Quality Rules</h4>
+        <ul>
+          <li>Admin screens: add/edit client, contacts, tools</li>
+          <li>Validation rules, dropdowns, formats</li>
+          <li>Dedupe logic (company + phone unique)</li>
+          <li>Forms → SharePoint flow with validation</li>
+        </ul>
+        <p class="muted">Deliverable: admin workflow + data quality protections</p>
+      </div>
+      <div class="week">
+        <h4>Week 5 — QA + UAT</h4>
+        <ul>
+          <li>Performance, permissions, search edge cases</li>
+          <li>Support team UAT scripts</li>
+          <li>Fixes + final polish</li>
+        </ul>
+        <p class="muted">Deliverable: UAT sign‑off build</p>
+      </div>
+      <div class="week">
+        <h4>Week 6 — Deployment + Training</h4>
+        <ul>
+          <li>Deploy to Prod</li>
+          <li>Permissions rollout</li>
+          <li>Quick user guide + 30–60 min training</li>
+          <li>Post‑go‑live support window</li>
+        </ul>
+        <p class="muted">Deliverable: production app live + handover</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="data-model">
+    <h2>Data Model (SharePoint Lists)</h2>
+    <div class="card">
+      <div class="diagram">
+        <div class="box">Clients<br>(ClientID, Name, Phone)</div>
+        <div class="arrow">→</div>
+        <div class="box">Contacts<br>(ClientID, Name, Role)</div>
+        <div class="arrow">→</div>
+        <div class="box">Tools/Services<br>(ClientID, Tool, Vendor)</div>
+      </div>
+      <div class="diagram" style="margin-top: 14px;">
+        <div class="box">Source Links<br>(ClientID, URL)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mockups">
+    <h2>UI Mockups (Dashboard, Search, Profile, Admin, Ticket)</h2>
+    <div class="card">
+      <h3>Dashboard / Home</h3>
+      <img src="assets/dashboard_mockup.svg" alt="Dashboard mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+    <div class="card">
+      <h3>Search / Results</h3>
+      <img src="assets/search_mockup.svg" alt="Search mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+    <div class="card">
+      <h3>Client Profile</h3>
+      <img src="assets/profile_mockup.svg" alt="Client profile mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+    <div class="card">
+      <h3>Contact Details</h3>
+      <img src="assets/contact_details_mockup.svg" alt="Contact details mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+    <div class="card">
+      <h3>Admin / Data Entry</h3>
+      <img src="assets/admin_mockup.svg" alt="Admin mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+    <div class="card">
+      <h3>Create Ticket</h3>
+      <img src="assets/ticket_mockup.svg" alt="Ticket mockup" style="width:100%; border-radius:12px; border:1px solid #1f2937;" />
+    </div>
+  </section>
+
+  <section id="flow">
+    <h2>User Flow (Call Handling)</h2>
+    <div class="card">
+      <ol>
+        <li>Staff opens Power App (Microsoft login).</li>
+        <li>Search client by company/phone/staff.</li>
+        <li>App shows profile details + contacts + tools.</li>
+        <li>Press “Create Ticket” → Ninja ticket page.</li>
+        <li>Update or add info if authorized.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2>Timeline Expectations</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Most Common</h3>
+        <p><strong>4–6 weeks</strong> for MVP + deployment.</p>
+      </div>
+      <div class="card">
+        <h3>If Data Is Messy</h3>
+        <p><strong>6–8 weeks</strong> if duplicates/slow approvals.</p>
+      </div>
+      <div class="card">
+        <h3>Full Ninja API Integration</h3>
+        <p><strong>+2 to +4 weeks</strong> for custom connector, mapping, testing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="next">
+    <h2>Next Steps</h2>
+    <div class="card">
+      <ul>
+        <li>Confirm scope & data fields</li>
+        <li>Approve roadmap & timeline</li>
+        <li>Provide branding assets (optional)</li>
+        <li>Start Week 1 discovery and list design</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    Ready for GitHub Pages • Save as <strong>index.html</strong>
+  </footer>
+</body>
+</html>

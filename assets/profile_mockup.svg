@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1280" height="720" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="40" width="1280" height="70" rx="18" fill="#0f172a"/>
+  <text x="100" y="85" fill="#ffffff" font-family="Segoe UI, Arial" font-size="24">Client Profile — ABC Corp</text>
+
+  <rect x="100" y="130" width="600" height="180" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="170" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Main Info</text>
+  <text x="130" y="205" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Phone: 555‑0100</text>
+  <text x="130" y="235" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Address: 123 Main St</text>
+  <text x="130" y="265" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Industry: Logistics</text>
+
+  <rect x="730" y="130" width="570" height="180" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="760" y="170" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Contacts (Top 2)</text>
+  <text x="760" y="205" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Maria Santos — IT Manager</text>
+  <text x="760" y="235" fill="#475569" font-size="16" font-family="Segoe UI, Arial">John Cruz — Support Lead</text>
+
+  <rect x="100" y="330" width="600" height="180" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="370" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Tools / Services</text>
+  <text x="130" y="405" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Ninja, Microsoft 365, Antivirus</text>
+  <text x="130" y="435" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Backup: Veeam</text>
+
+  <rect x="730" y="330" width="570" height="180" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="760" y="370" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Source Links</text>
+  <text x="760" y="405" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Portal · Docs · Notes</text>
+  <text x="760" y="435" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Contract: Active</text>
+
+  <rect x="500" y="550" width="400" height="70" rx="12" fill="#0ea5e9"/>
+  <text x="585" y="596" fill="#ffffff" font-size="18" font-family="Segoe UI, Arial">Create Ticket (Ninja)</text>
+</svg>

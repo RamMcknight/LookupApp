@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800">
+  <rect width="1400" height="800" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1280" height="720" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="40" width="1280" height="70" rx="18" fill="#0f172a"/>
+  <text x="100" y="85" fill="#ffffff" font-family="Segoe UI, Arial" font-size="24">Contact Details — Maria Santos</text>
+
+  <rect x="100" y="140" width="1200" height="140" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="190" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">IT Manager</text>
+  <text x="130" y="220" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Phone: 555‑0108</text>
+  <text x="130" y="250" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Email: maria@abccorp.com</text>
+
+  <rect x="100" y="310" width="580" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="130" y="355" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Preferred Contact</text>
+  <text x="130" y="390" fill="#475569" font-size="16" font-family="Segoe UI, Arial">Email / Phone / Portal</text>
+
+  <rect x="720" y="310" width="580" height="160" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="750" y="355" fill="#0f172a" font-size="18" font-family="Segoe UI, Arial">Recent Tickets</text>
+  <text x="750" y="390" fill="#475569" font-size="16" font-family="Segoe UI, Arial">#2024‑001 · #2024‑008</text>
+
+  <rect x="520" y="520" width="360" height="70" rx="12" fill="#22c55e"/>
+  <text x="650" y="565" fill="#ffffff" font-size="18" font-family="Segoe UI, Arial">Update</text>
+</svg>
